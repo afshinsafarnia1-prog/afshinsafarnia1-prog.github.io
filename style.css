@@ -1133,3 +1133,14 @@ a,button,input,select,textarea{transition:background-color .18s ease,border-colo
   margin-top:2px;
  }
 }
+
+
+/* Mobile therapist profile: keep the name and professional title beside the portrait. */
+@media(max-width:480px){
+  .profile-hero{display:flex;align-items:center;gap:12px;padding:14px}
+  .profile-photo,.profile-monogram{width:96px;height:112px;flex:0 0 96px}
+  .profile-intro{min-width:0;flex:1}
+  .profile-intro h1{font-size:clamp(19px,5.2vw,23px);line-height:1.45;margin:2px 0 6px}
+  .profile-headline{font-size:12px;line-height:1.8;margin:4px 0}
+  .profile-session{font-size:11px;line-height:1.7}
+}
