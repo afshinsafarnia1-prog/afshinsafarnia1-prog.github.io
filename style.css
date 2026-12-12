@@ -1148,3 +1148,15 @@ a,button,input,select,textarea{transition:background-color .18s ease,border-colo
 
 /* Show the complete therapist portrait on the public profile; do not crop the uploaded photo. */
 #therapistProfile .profile-photo{object-fit:contain!important;object-position:center center!important;background:#f1f5f2!important;}
+
+
+/* On portrait phones, lower the TOP profile card containing the portrait by 5 cm.
+   Do not move the details panel; landscape and desktop layouts remain unchanged. */
+@media screen and (max-width: 480px) and (orientation: portrait) {
+  #therapistProfile .profile-hero {
+    margin-top: 5cm !important;
+  }
+  #therapistProfile .profile-content-grid {
+    margin-top: 0 !important;
+  }
+}
