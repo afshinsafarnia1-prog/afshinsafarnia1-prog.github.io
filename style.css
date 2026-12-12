@@ -1144,3 +1144,7 @@ a,button,input,select,textarea{transition:background-color .18s ease,border-colo
   .profile-headline{font-size:12px;line-height:1.8;margin:4px 0}
   .profile-session{font-size:11px;line-height:1.7}
 }
+
+
+/* Show the complete therapist portrait on the public profile; do not crop the uploaded photo. */
+#therapistProfile .profile-photo{object-fit:contain!important;object-position:center center!important;background:#f1f5f2!important;}
