@@ -1,7 +1,8 @@
-const CACHE = "yadshin-shell-v50";
+const CACHE = "yadshin-shell-v51";
 const CORE_ASSETS = [
   "/",
   "/index.html",
+  "/contact.html",
   "/initial-guidance.html",
   "/standards.html",
   "/articles/why-assessment-matters.html",
